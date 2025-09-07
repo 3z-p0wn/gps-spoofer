@@ -1,6 +1,6 @@
 # GPS Spoofer
 
-Una aplicación Android sencilla desarrollada en **Kotlin + Jetpack Compose** que permite simular ubicaciones GPS personalizadas. Ideal para pruebas de aplicaciones que dependen de la localización.
+Una aplicación Android sencilla desarrollada en **Kotlin + Jetpack Compose** que permite falsificar ubicaciones GPS en Android utilizando Mock Location API. 
 
 ---
 
@@ -13,7 +13,7 @@ Una aplicación Android sencilla desarrollada en **Kotlin + Jetpack Compose** qu
 ---
 
 ## Captura de pantalla
-![captura-aplicacion](captura.jpeg)
+<img src="captura.jpeg" alt="captura" style="width:30%; height:auto;">
 ---
 
 ## Instalación
